@@ -1,0 +1,32 @@
+{
+  "name": "monica-ats",
+  "version": "0.1.0",
+  "description": "Reads a CV the way an applicant tracking system does, from PDF or Word, and scores it with evidence for every finding. Runs in the browser or Node.",
+  "license": "MIT",
+  "author": "Raphael Miyoyo",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js"
+  },
+  "bin": {
+    "monica-ats": "./bin/monica-ats.js"
+  },
+  "files": ["src", "bin", "data"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "keywords": ["ats", "cv", "resume", "parser", "pdf", "docx", "applicant-tracking-system", "kenya"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rmiyoyo/monica-ats.git"
+  },
+  "homepage": "https://monicahr.com/cv-checker/"
+}
